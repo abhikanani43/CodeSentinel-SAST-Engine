@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Allow: /report/
+Disallow: /api/
+
+Sitemap: https://your-app.vercel.app/sitemap.xml
