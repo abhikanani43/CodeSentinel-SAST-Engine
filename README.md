@@ -1,4 +1,4 @@
-# CodeSentinel — SAST Engine
+# CodeSentinel - SAST Engine
 
 Scans a public GitHub repo for security issues: hardcoded secrets, injection flaws, insecure crypto, SSRF, path traversal, and more. Regex-based rule matching plus a taint-flow pass for JS/TS, with optional AI-written fix suggestions.
 
