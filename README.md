@@ -2,7 +2,7 @@
 
 Scans a public GitHub repo for security issues: hardcoded secrets, injection flaws, insecure crypto, SSRF, path traversal, and more. Regex-based rule matching plus a taint-flow pass for JS/TS, with optional AI-written fix suggestions.
 
-The actual app lives in `codesentinel/` — that's where you `cd` and run everything.
+The actual app lives in `codesentinel/` - that's where you `cd` and run everything.
 
 ---
 
